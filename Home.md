@@ -8,3 +8,8 @@ Il sera actif sur [ce serveur](https://discord.gg/93BVEz6).
     - [count](Commandes#count)
   - [Modération](Commandes#modération)
     - [tempmute](Commandes#tempmute-user-user-temps)
+- [Installation](Installation)
+  - [Dépendances logicielles](Installation#dépendances-logicielles)
+  - [Téléchargement](Installation#téléchargement)
+  - [Paramètrage](Installation#paramètrage)
+  - [Environnement Virtuel](Installation#environnement-virtuel)
