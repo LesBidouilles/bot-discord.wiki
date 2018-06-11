@@ -1,16 +1,19 @@
 Les commandes sont préfixées par *
 
+# Utilitaires
+
+## help
+
+Affiche l'aide du bot.
+
+
 ## count
 
 Compte les messages de la personne lançant la commande dans le canal où cette dernière est lancée.
 
 À cause de limitations dans l'API Discord, cette commande est limitée aux 100 derniers messages du canal.
 
-
-## help
-
-Affiche l'aide du bot.
-
+# Modération
 
 ## tempmute @user [@user...] temps
 
